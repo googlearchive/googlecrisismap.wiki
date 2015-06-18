@@ -1,4 +1,4 @@
-How to deploy your own instance of Google Crisis Map.
+**How to deploy your own instance of Google Crisis Map.**
 
 ## Step 1. Create a new app ##
 
@@ -6,11 +6,11 @@ Go to http://appspot.com/ and click "Create Application".  Choose an *applicatio
 
 ## Step 2. Get the App Engine SDK ##
 
-On the [https://developers.google.com/appengine/downloads App Engine Downloads] page, download and install the SDK package for your platform.
+On the [App Engine Downloads](https://developers.google.com/appengine/downloads) page, download and install the SDK package for your platform.
 
 ## Step 3. Get the code ##
 
-Download the latest zip file from the [https://drive.google.com/#folders/0Bx3lspqM75QyUm45VjAzal83N0E Downloads] folder for this project.  Unzip the file.
+Download the latest zip file from the [Downloads](https://drive.google.com/#folders/0Bx3lspqM75QyUm45VjAzal83N0E) folder for this project.  Unzip the file.
 
 ## Step 4. Deploy the code to your app ##
 
