@@ -22,12 +22,12 @@ Do these steps in order.
   * Mac: Go to http://developer.apple.com/downloads, download Command Line Tools for XCode, and install. You will need to obtain a (free) Apple developer ID in order to download.
 
 **Closure Compiler and Library**
-  * All platforms:
+* All platforms:
     * Make a local clone of the Closure library in your $HOME directory by typing:
-{{{
-git clone https://github.com/google/closure-library.git closure
-}}}
-      * The directory $HOME/closure should now exist.
+
+            git clone https://github.com/google/closure-library.git closure
+
+      The directory $HOME/closure should now exist.
     * Download [the compiler zip file](http://dl.google.com/closure-compiler/compiler-latest.zip) and unzip it in $HOME/closure (ignore the warning about overwriting README).
       * $HOME/closure/closure/goog and $HOME/closure/compiler.jar should now exist.
 
@@ -42,26 +42,22 @@ git clone https://github.com/google/closure-library.git closure
 
 **Google JS Test**
 
-  * Linux: See [instructions for Ubuntu](https://github.com/google/googlecrisismap/wiki/Installing-Gjstest-On-Ubuntu) or [general instructions](https://code.google.com/p/google-js-test/wiki/Installing).
+  * Linux: See [[instructions for Ubuntu|Installing-Gjstest-On-Ubuntu]] or [general instructions](https://code.google.com/p/google-js-test/wiki/Installing).
   * Mac: Go to the [downloads folder](https://drive.google.com/#folders/0Bx3lspqM75QyUm45VjAzal83N0E) and download gjstest-kegs.tar.gz.  Unpack it in /usr/local with the following commands:
-{{{
-cd /usr/local
-sudo tar xvfz ~/Downloads/gjstest-kegs.tar.gz
-}}}
+    cd /usr/local
+    sudo tar xvfz ~/Downloads/gjstest-kegs.tar.gz
       * This will put libraries in /usr/local/Cellar and add symlinks to /usr/local/lib and /usr/local/bin.  You may need to add /usr/local/bin to your $PATH.
 
 ## Step 2. Get the code ##
 
- * Create a text file at $HOME/.hgrc containing these two lines (fill in your name and e-mail address):
-{{{
-[ui]
-username = John Doe <john@example.com>
-}}}
+* Create a text file at $HOME/.hgrc containing these two lines (fill in your name and e-mail address):
 
- * Make a local clone of the code repository (this assumes you want to put the code in a directory called `googlecrisismap`):
-{{{
-hg clone https://code.google.com/p/googlecrisismap
-}}}
+        [ui]
+        username = John Doe <john@example.com>
+
+* Make a local clone of the code repository (this assumes you want to put the code in a directory called `googlecrisismap`):
+
+        hg clone https://code.google.com/p/googlecrisismap
 
 Questions about Mercurial?  Check out the [quickstart guide](http://mercurial.selenic.com/wiki/QuickStart).
 
@@ -77,16 +73,16 @@ You can run a single JS test continuously (~3-4 times per second) while you edit
 
 ## Step 5. Try the app! ##
 
- * Type: `tools/run` or, if you have made code changes, rebuild and run by typing `make run`
+* Type: `tools/run` or, if you have made code changes, rebuild and run by typing `make run`
 
- * Visit http://localhost:8000/maps in a browser.
+* Visit http://localhost:8000/maps in a browser.
 
- * The first time you visit the page, you will see a list of test sign-in options. Choose either an 'alpha.test' or 'beta.test' user and click 'Sign in'.
+* The first time you visit the page, you will see a list of test sign-in options. Choose either an 'alpha.test' or 'beta.test' user and click 'Sign in'.
 
- * Dismiss the welcome pop-up.
+* Dismiss the welcome pop-up.
 
- * You will need to set up a domain before you can create a map. Click the 'Create domain alpha.test' (or beta.test) link in the left navigation bar. Alternatively, you can click the red 'Create map' button and then click the 'Setup alpha.test' (or beta.test) button.
+* You will need to set up a domain before you can create a map. Click the 'Create domain alpha.test' (or beta.test) link in the left navigation bar. Alternatively, you can click the red 'Create map' button and then click the 'Setup alpha.test' (or beta.test) button.
 
- * Click 'OK' on the domain administration popup.
+* Click 'OK' on the domain administration popup.
 
- * Click 'Create map' to start editing a new map.
+* Click 'Create map' to start editing a new map.
