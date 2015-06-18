@@ -23,16 +23,16 @@ When calculating the fetch interval, a fixed cost of 50000 bytes is added to the
 
 To limit all fetches to once per hour, you could do:
 
-<code>config.Set('metadata_min_interval_seconds', 3600)</code>
+    config.Set('metadata_min_interval_seconds', 3600)
 
 To reduce the overall fetch rate, you could do:
 
-<code>config.Set('metadata_max_megabytes_per_day_per_source', 5)</code>
+    config.Set('metadata_max_megabytes_per_day_per_source', 5)
 
 To turn off metadata fetching completely, do:
 
-<code>config.Set('metadata_max_megabytes_per_day_per_source', 0)</code>
+    config.Set('metadata_max_megabytes_per_day_per_source', 0)
 
 Usually, these fetches are not logged to the datastore.  To log every fetch to the MetadataFetchLog table, do:
 
-<code>config.Set('metadata_fetch_log', True)</code>
+    config.Set('metadata_fetch_log', True)
