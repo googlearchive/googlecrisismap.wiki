@@ -1,4 +1,6 @@
-These are instructions for new developers. You can develop on Linux or Mac, though these instructions are easier for Mac.
+**Instructions for new developers**
+
+You can develop on Linux or Mac, though these instructions are easier for Mac.
 
 ## Step 1. Get tools ##
 
