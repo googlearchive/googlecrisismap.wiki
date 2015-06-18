@@ -1,4 +1,4 @@
-#summary How to install Google JS Test on Ubuntu Linux
+**How to install Google JS Test on Ubuntu Linux**
 
 To get a working `gjstest` command, do the following steps in order.  (This has been tested on Ubuntu 12.04 LTS.)
 
