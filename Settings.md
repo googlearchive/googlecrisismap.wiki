@@ -1,11 +1,10 @@
-#summary Configuring your application settings
+**Configuring your application settings**
 
 The running app has some configuration settings that you can set using the Python console.
 
 To start the console, type `tools/console :8000` to connect to a local development server, or `tools/console <app_id>.appspot.com` to connect to your application running at appspot.com.
 
-
-=== Metadata system ===
+## Metadata system ##
 
 Crisis Map will periodically fetch the source data for every known layer to update its knowledge of when the layer was last updated, how large the data file is, and whether it contains errors.  This metadata is then displayed in the user interface to help users understand how reliable and fresh the layer is.
 
@@ -23,13 +22,17 @@ When calculating the fetch interval, a fixed cost of 50000 bytes is added to the
   * 50 Mb: 1 day
 
 To limit all fetches to once per hour, you could do:
+
 <code>config.Set('metadata_min_interval_seconds', 3600)</code>
 
 To reduce the overall fetch rate, you could do:
+
 <code>config.Set('metadata_max_megabytes_per_day_per_source', 5)</code>
 
 To turn off metadata fetching completely, do:
+
 <code>config.Set('metadata_max_megabytes_per_day_per_source', 0)</code>
 
 Usually, these fetches are not logged to the datastore.  To log every fetch to the MetadataFetchLog table, do:
+
 <code>config.Set('metadata_fetch_log', True)</code>
