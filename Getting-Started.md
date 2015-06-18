@@ -5,15 +5,15 @@ These are instructions for new developers. You can develop on Linux or Mac, thou
 Do these steps in order.
 
 **Python 2.7**
-  * Linux: Try running `python2.7` to see if you already have it.  If not, go to the [http://www.python.org/download/releases/2.7.3 Python site], download, and install.
+  * Linux: Try running `python2.7` to see if you already have it.  If not, go to the [Python site](http://www.python.org/download/releases/2.7.3), download, and install.
   * Mac: Nothing to do; it's already installed.
 
 **Java 7**
-  * All platforms: Try `java -version` to see what you have. If you don't see "version 1.7" then [http://www.oracle.com/technetwork/java/javase/downloads/index.html download from Oracle] and install.
+  * All platforms: Try `java -version` to see what you have. If you don't see "version 1.7" then [download from Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html) and install.
 
 **Mercurial**
   * Ubuntu Linux: `sudo apt-get install mercurial`
-  * Mac or other Linux: Go to the [http://mercurial.selenic.com/ Mercurial site], download, and install.  Close any existing terminal windows.
+  * Mac or other Linux: Go to the [Mercurial site](http://mercurial.selenic.com/), download, and install.  Close any existing terminal windows.
 
 **make**
   * Linux: Nothing to do; it's already installed.
@@ -26,12 +26,12 @@ Do these steps in order.
 git clone https://github.com/google/closure-library.git closure
 }}}
       * The directory $HOME/closure should now exist.
-    * Download [http://dl.google.com/closure-compiler/compiler-latest.zip the compiler zip file] and unzip it in $HOME/closure (ignore the warning about overwriting README).
+    * Download [the compiler zip file](http://dl.google.com/closure-compiler/compiler-latest.zip) and unzip it in $HOME/closure (ignore the warning about overwriting README).
       * $HOME/closure/closure/goog and $HOME/closure/compiler.jar should now exist.
 
 **App Engine SDK 1.8 for Python** (note, some versions below 1.7.6 have bugs!)
   * All platforms:
-      * Download [http://googleappengine.googlecode.com/files/google_appengine_1.8.9.zip the SDK zip file].
+      * Download [the SDK zip file](http://googleappengine.googlecode.com/files/google_appengine_1.8.9.zip).
       * In your $HOME directory, unzip the zip file.
       * $HOME/google_appengine/dev_appserver.py should now exist.
 
@@ -40,8 +40,8 @@ git clone https://github.com/google/closure-library.git closure
 
 **Google JS Test**
 
-  * Linux: See [InstallingGjstestOnUbuntu instructions for Ubuntu] or [https://code.google.com/p/google-js-test/wiki/Installing general instructions].
-  * Mac: Go to the [https://drive.google.com/#folders/0Bx3lspqM75QyUm45VjAzal83N0E downloads folder] and download gjstest-kegs.tar.gz.  Unpack it in /usr/local with the following commands:
+  * Linux: See [instructions for Ubuntu](https://github.com/google/googlecrisismap/wiki/Installing-Gjstest-On-Ubuntu) or [general instructions](https://code.google.com/p/google-js-test/wiki/Installing).
+  * Mac: Go to the [downloads folder](https://drive.google.com/#folders/0Bx3lspqM75QyUm45VjAzal83N0E) and download gjstest-kegs.tar.gz.  Unpack it in /usr/local with the following commands:
 {{{
 cd /usr/local
 sudo tar xvfz ~/Downloads/gjstest-kegs.tar.gz
@@ -61,7 +61,7 @@ username = John Doe <john@example.com>
 hg clone https://code.google.com/p/googlecrisismap
 }}}
 
-Questions about Mercurial?  Check out the [http://mercurial.selenic.com/wiki/QuickStart quickstart guide].
+Questions about Mercurial?  Check out the [quickstart guide](http://mercurial.selenic.com/wiki/QuickStart).
 
 ## Step 3. Build the app ##
 
