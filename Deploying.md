@@ -1,36 +1,36 @@
 **How to deploy your own instance of Google Crisis Map.**
 
-## Step 1. Create a new app ##
+## Step 1: Create a new app ##
 
-Go to http://appspot.com/ and click "Create Application".  Choose an **application ID** for your application and fill out the form.
+Go to https://appengine.google.com/ and click "Create Application".  Choose an **application ID** for your application and fill out the form.
 
-## Step 2. Get the App Engine SDK ##
+## Step 2: Get the App Engine SDK ##
 
-On the [App Engine Downloads](https://developers.google.com/appengine/downloads) page, download and install the SDK package for your platform.
+On the [App Engine Downloads](https://cloud.google.com/appengine/downloads) page, download and install the SDK package for your platform.
 
-## Step 3. Get the code ##
+## Step 3: Get the code ##
 
 Download the latest zip file from the [Downloads](https://drive.google.com/#folders/0Bx3lspqM75QyUm45VjAzal83N0E) folder for this project.  Unzip the file.
 
-## Step 4. Deploy the code to your app ##
+## Step 4: Deploy the code to your app ##
 
 Open a terminal window and use the `cd` command to go into the `googlecrisismap-NNN` directory that was just unzipped. Then type:
 
     appcfg.py update . -A APP_ID
 
-(Replace APP_ID with your application ID.)
+(Replace APP_ID with your application ID)
 
-## Step 5. Wait for indexes to build ##
+## Step 5: Wait for indexes to build ##
 
-Visit http://appspot.com/, select your app, and click "Datastore Indexes" on the left.  Wait until all the indexes have "Serving" in the "Status" column before proceeding.
+Visit https://appengine.google.com/, select your app, and click "Datastore Indexes" on the left.  Wait until all the indexes have "Serving" in the "Status" column before proceeding.
 
-## Step 6. Grant yourself administrator access ##
+## Step 6: Grant yourself administrator access ##
 
-In order to create maps or allow other users to create maps, you'll need to execute some commands in the console.  Type:
+In order to create maps or allow other users to create maps, you'll need to execute some commands in the console. Type:
 
     tools/console APP_ID.appspot.com
 
-(Replace APP_ID with your application ID.)
+(Replace APP_ID with your application ID)
 
 and then log in with the e-mail address and password of the Google Account that you used to create the application in step 1.  Once you are logged in, enter these two commands:
 
@@ -39,7 +39,7 @@ and then log in with the e-mail address and password of the Google Account that 
 
 Replace YOUR_EMAIL with the e-mail address of your Google Account.
 
-## Step 7. Try your app ##
+## Step 7: Try your app ##
 
 To get started, go to: http://APP_ID.appspot.com/.maps
 
