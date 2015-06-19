@@ -2,7 +2,7 @@
 
 You can develop on Linux or Mac, though these instructions are easier for Mac.
 
-## Step 1. Get tools ##
+## Step 1: Get tools ##
 
 Do these steps in order.
 
@@ -48,7 +48,7 @@ Do these steps in order.
     sudo tar xvfz ~/Downloads/gjstest-kegs.tar.gz
       * This will put libraries in /usr/local/Cellar and add symlinks to /usr/local/lib and /usr/local/bin.  You may need to add /usr/local/bin to your $PATH.
 
-## Step 2. Get the code ##
+## Step 2: Get the code ##
 
 * Create a text file at $HOME/.hgrc containing these two lines (fill in your name and e-mail address):
 
@@ -61,21 +61,21 @@ Do these steps in order.
 
 Questions about Mercurial?  Check out the [quickstart guide](http://mercurial.selenic.com/wiki/QuickStart).
 
-## Step 3. Build the app ##
+## Step 3: Build the app ##
 
 Go into the `googlecrisismap` directory you created in Step 2 and type `make`.
 
-## Step 4. Test the app ##
+## Step 4: Test the app ##
 
 To run all the tests: `make test`
 
 You can run a single JS test continuously (~3-4 times per second) while you edit.  For example: `tools/ctest map_model_test`
 
-## Step 5. Try the app! ##
+## Step 5: Try the app! ##
 
 * Type: `tools/run` or, if you have made code changes, rebuild and run by typing `make run`
 
-* Visit http://localhost:8000/maps in a browser.
+* Visit [http://localhost:8000/crisismaps/maps](http://localhost:8000/crisismaps/maps) in a browser.
 
 * The first time you visit the page, you will see a list of test sign-in options. Choose either an 'alpha.test' or 'beta.test' user and click 'Sign in'.
 
