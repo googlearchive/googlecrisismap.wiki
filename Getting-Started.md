@@ -50,11 +50,6 @@ Do these steps in order.
 
 ## Step 2: Get the code ##
 
-* Create a text file at $HOME/.hgrc containing these two lines (fill in your name and e-mail address):
-
-        [ui]
-        username = John Doe <john@example.com>
-
 * Make a local clone of the code repository (this assumes you want to put the code in a directory called `googlecrisismap`):
 
         git clone https://github.com/google/googlecrisismap.git
