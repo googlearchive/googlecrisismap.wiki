@@ -73,7 +73,7 @@ You can run a single JS test continuously (~3-4 times per second) while you edit
 
 * Type: `tools/run` or, if you have made code changes, rebuild and run by typing `make run`
 
-* Visit [http://localhost:8000/crisismaps/maps](http://localhost:8000/crisismaps/maps) in a browser.
+* Visit [http://localhost:8000/crisismap/.maps](http://localhost:8000/crisismap/.maps) in a browser.
 
 * The first time you visit the page, you will see a list of test sign-in options. Choose either an 'alpha.test' or 'beta.test' user and click 'Sign in'.
 
