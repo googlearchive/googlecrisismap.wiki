@@ -57,7 +57,7 @@ Do these steps in order.
 
 * Make a local clone of the code repository (this assumes you want to put the code in a directory called `googlecrisismap`):
 
-        git clone https://github.com/google/googlecrisismap
+        git clone https://github.com/google/googlecrisismap.git
 
 ## Step 3: Build the app ##
 
