@@ -34,7 +34,7 @@ In order to create maps or allow other users to create maps, you'll need to exec
 
 and then log in with the e-mail address and password (possibly an [Application-Specific Password](https://support.google.com/accounts/answer/185833?hl=en)) of the Google Account that you used to create the application in step 1.  Once you are logged in, enter these two commands:
 
-    domains.Domain.Create('gmail.com')
+    domains.Domain.Put('gmail.com')
     Grant(users.GetForEmail('YOUR_EMAIL').id, 'DOMAIN_ADMIN', 'gmail.com')
 
 Replace YOUR_EMAIL with the e-mail address of your Google Account.
