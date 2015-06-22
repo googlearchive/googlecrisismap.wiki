@@ -13,9 +13,9 @@ Do these steps in order.
 **Java 7**
   * All platforms: Try `java -version` to see what you have. If you don't see "version 1.7" then [download from Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html) and install.
 
-**Mercurial**
-  * Ubuntu Linux: `sudo apt-get install mercurial`
-  * Mac or other Linux: Go to the [Mercurial site](http://mercurial.selenic.com/), download, and install.  Close any existing terminal windows.
+**Git**
+  * Ubuntu Linux: `sudo apt-get install git`
+  * Mac or other Linux: Go to the [Git site](https://git-scm.com/downloads), download, and install.  Close any existing terminal windows.
 
 **make**
   * Linux: Nothing to do; it's already installed.
@@ -57,9 +57,7 @@ Do these steps in order.
 
 * Make a local clone of the code repository (this assumes you want to put the code in a directory called `googlecrisismap`):
 
-        hg clone https://code.google.com/p/googlecrisismap
-
-Questions about Mercurial?  Check out the [quickstart guide](http://mercurial.selenic.com/wiki/QuickStart).
+        git clone https://github.com/google/googlecrisismap
 
 ## Step 3: Build the app ##
 
