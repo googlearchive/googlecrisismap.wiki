@@ -6,7 +6,7 @@ Go to https://appengine.google.com/ and click "Create Application".  Choose an *
 
 ## Step 2: Get the App Engine SDK ##
 
-On the [App Engine Downloads](https://cloud.google.com/appengine/downloads) page, download and install the SDK package for your platform.
+On the [App Engine Downloads](https://cloud.google.com/appengine/downloads) page, download and install the SDK for Python package for your platform.
 
 ## Step 3: Get the code ##
 
