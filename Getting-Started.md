@@ -44,9 +44,11 @@ Do these steps in order.
 
   * Linux: See [[instructions for Ubuntu|Installing-Gjstest-On-Ubuntu]] or [general instructions](https://code.google.com/p/google-js-test/wiki/Installing).
   * Mac: Go to the [downloads folder](https://drive.google.com/#folders/0Bx3lspqM75QyUm45VjAzal83N0E) and download gjstest-kegs.tar.gz.  Unpack it in /usr/local with the following commands:
-    cd /usr/local
-    sudo tar xvfz ~/Downloads/gjstest-kegs.tar.gz
-      * This will put libraries in /usr/local/Cellar and add symlinks to /usr/local/lib and /usr/local/bin.  You may need to add /usr/local/bin to your $PATH.
+    
+        cd /usr/local
+        sudo tar xvfz ~/Downloads/gjstest-kegs.tar.gz
+        
+    * This will put libraries in /usr/local/Cellar and add symlinks to /usr/local/lib and /usr/local/bin.  You may need to add /usr/local/bin to your $PATH.
 
 ## Step 2: Get the code ##
 
