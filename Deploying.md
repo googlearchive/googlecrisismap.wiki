@@ -18,7 +18,7 @@ Open a terminal window and use the `cd` command to go into the `googlecrisismap-
 
     appcfg.py update . -A PROJECT_ID
 
-(Replace APP_ID with your Project ID)
+(Replace PROJECT_ID with your Project ID)
 
 ## Step 5: Wait for indexes to build ##
 
