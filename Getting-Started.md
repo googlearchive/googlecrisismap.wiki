@@ -76,7 +76,7 @@ You can run a single JS test continuously (~3-4 times per second) while you edit
 
 * Dismiss the welcome pop-up.
 
-* You will need to set up a domain before you can create a map. Click the 'Create domain alpha.test' (or beta.test) link in the left navigation bar. Alternatively, you can click the red 'Create map' button and then click the 'Setup alpha.test' (or beta.test) button.
+* You will need to set up a domain before you can create a map. Click the red 'Create map' button and then click the 'Setup alpha.test' (or beta.test) button.
 
 * Click 'OK' on the domain administration popup.
 
